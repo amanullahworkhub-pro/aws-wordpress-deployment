@@ -1,10 +1,36 @@
 # AWS WordPress Deployment on AWS EC2
 
+
+## Key Features
+
+- Deployed WordPress on AWS EC2 (Ubuntu)
+- Configured Nginx web server
+- Installed and secured MySQL database
+- Enabled HTTPS with Let's Encrypt SSL
+- Configured AWS Security Groups
+- Connected WordPress with backend database
+- Verified live website accessibility
+
+---
+
 ## Project Summary
 
 This project demonstrates the deployment of a secure and production-ready WordPress website on AWS EC2 using Ubuntu, Nginx, PHP, MySQL, and SSL.
 
 The goal was to build a reliable hosting environment with better performance, security, and control compared to traditional shared hosting solutions.
+
+---
+
+## Key Technologies
+
+- AWS EC2
+- Ubuntu Linux
+- Nginx
+- PHP
+- MySQL
+- WordPress
+- Let's Encrypt SSL
+- AWS Security Groups
 
 ---
 
@@ -60,11 +86,11 @@ The server was configured to securely handle web traffic and deliver WordPress c
 
 ## Project Outcomes
 
-* Successfully deployed a live WordPress website
-* HTTPS enabled with SSL encryption
-* Secure server access through AWS Security Groups
+* Successfully deployed a publicly accessible WordPress website on AWS EC2
+* Enabled HTTPS using Let's Encrypt SSL
+* Configured secure inbound access using AWS Security Groups
 * Improved control compared to shared hosting
-* Production-ready Linux-based hosting environment
+* Implemented a Linux-based hosting environment with Nginx and MySQL
 
 ---
 
@@ -77,6 +103,9 @@ The server was configured to securely handle web traffic and deliver WordPress c
 * MySQL Database Setup
 * SSL Configuration
 * Basic Troubleshooting and Server Security
+
+---
+
 ## Screenshots
 
 ### EC2 Instance Running
@@ -107,14 +136,28 @@ The server was configured to securely handle web traffic and deliver WordPress c
 
 ## Challenges Faced
 
-During deployment, I encountered configuration-related issues while connecting WordPress with the backend services.
+During the deployment process, I encountered several real-world configuration issues while setting up the WordPress environment.
 
-The issue was resolved through troubleshooting server configurations and validating service connectivity.
+### WordPress Import Issue
 
-This project strengthened my understanding of Linux server administration and cloud-based web hosting.
+While importing the website content, the process failed due to PHP upload and execution limits. I investigated the issue, modified the PHP configuration, restarted the required services, and successfully completed the import process.
+
+### WordPress Configuration Challenges
+
+During the initial setup, WordPress configuration required troubleshooting related to application settings and server-side configuration. I verified the database connection, reviewed configuration files, and validated service status to ensure a successful deployment.
+
+### SSL and Web Server Validation
+
+After deployment, I verified Nginx, PHP, and SSL configurations to ensure secure HTTPS access and proper website functionality.
+
+Resolving these issues provided practical experience in Linux troubleshooting, WordPress administration, Nginx configuration, and AWS-hosted web infrastructure.
 
 ---
 
 ## Conclusion
 
-This project provided hands-on experience with deploying and managing a WordPress application on AWS infrastructure using industry-standard tools and practices.
+This project demonstrates my ability to deploy, configure, secure, and troubleshoot a WordPress application on AWS EC2.
+
+The deployment included Linux server administration, Nginx configuration, MySQL database setup, SSL implementation, WordPress installation, and troubleshooting real-world deployment issues.
+
+The final result was a secure and functional WordPress environment running on AWS infrastructure.
