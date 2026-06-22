@@ -108,6 +108,7 @@ The server was configured to securely handle web traffic and deliver WordPress c
 
 ## Screenshots
 
+
 ### EC2 Instance Running
 
 ![EC2 Instance](screenshots/P1-01-ec2-instance-running.png)
@@ -120,17 +121,25 @@ The server was configured to securely handle web traffic and deliver WordPress c
 
 ![Nginx PHP](screenshots/P1-06-nginx-running-php-info.png)
 
-### WordPress Website
+### Live Website Homepage
 
-![WordPress](screenshots/P1-10-wordpress.png)
+![Homepage](screenshots/P1-live-website-homepage.png)
+
+### Menu Section
+
+![Menu](screenshots/P1-live-website-menu-section.png)
+
+### Reservation Section
+
+![Reservation](screenshots/P1-live-website-reservation-section.png)
 
 ### SSL Active
 
-![SSL Active](screenshots/P1-13-ssl-active-lock.png)
+![SSL](screenshots/P1-13-ssl-active-lock.png)
 
 ### WordPress Theme Configuration
 
-![WordPress Theme](screenshots/P1-17-wp-03-astra-installed.png)
+![Theme](screenshots/P1-17-wp-03-astra-installed.png)
 
 ---
 
